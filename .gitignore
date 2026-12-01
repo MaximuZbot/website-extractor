@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+build/
+extracted_content/
+extraction.log
+*.db
+*.sqlite
+.env
+.DS_Store
+Thumbs.db
